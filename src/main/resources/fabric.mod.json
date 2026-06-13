@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "spearswapper",
+	"version": "${version}",
+	"name": "SpearSwapper",
+	"description": "SpearSwapper — это удобный и легковесный клиентский мод для Майнкрафт 1.21.11, который автоматизирует механику рывков (глайда) с использованием копий или трезубцев. Больше никакого ручного переключения хотбара во время динамичного ПВП или паркура!",
+	"authors": [
+		"Akad4mka"
+	],
+	"contact": {
+	},
+	"license": "DD&L",
+	"icon": "assets/spearswapper/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.arm.SpearSwapper"
+		],
+		"client": [
+			"net.arm.SpearSwapperClient"
+		],
+		"fabric-datagen": [
+			"net.arm.SpearSwapperDataGenerator"
+		]
+	},
+	"mixins": [
+		"spearswapper.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.14.25",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
